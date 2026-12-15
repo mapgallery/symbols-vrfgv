@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 85.04 85.04"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="icon-fire station_Oproep_bd.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs3" />
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="9.3626791"
+     inkscape:cx="35.459936"
+     inkscape:cy="43.737481"
+     inkscape:window-width="1474"
+     inkscape:window-height="1115"
+     inkscape:window-x="5281"
+     inkscape:window-y="95"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg3" />
+  <title
+     id="title1">icon-fire station</title>
+  <g
+     id="Laag_2"
+     data-name="Laag 2"
+     style="fill:#d40000">
+    <circle
+       fill="param(fill)"
+       fill-opacity="param(fill-opacity)"
+       stroke="param(outline)"
+       stroke-opacity="param(outline-opacity)"
+       stroke-width="param(outline-width)"
+       cx="17.91"
+       cy="53.69"
+       r="7.09"
+       id="circle1"
+       style="fill:#d40000" />
+    <circle
+       fill="param(fill)"
+       fill-opacity="param(fill-opacity)"
+       stroke="param(outline)"
+       stroke-opacity="param(outline-opacity)"
+       stroke-width="param(outline-width)"
+       cx="42.52"
+       cy="11.06"
+       r="7.09"
+       id="circle2"
+       style="fill:#d40000" />
+    <circle
+       fill="param(fill)"
+       fill-opacity="param(fill-opacity)"
+       stroke="param(outline)"
+       stroke-opacity="param(outline-opacity)"
+       stroke-width="param(outline-width)"
+       cx="67.13"
+       cy="53.69"
+       r="7.09"
+       id="circle3"
+       style="fill:#d40000" />
+    <path
+       fill="param(fill)"
+       fill-opacity="param(fill-opacity)"
+       stroke="param(outline)"
+       stroke-opacity="param(outline-opacity)"
+       stroke-width="param(outline-width)"
+       d="M42.52,65.68l-.94-.38c-.38-.16-9.42-3.92-16.31-15.86s-5.64-21.65-5.58-22.06l.14-1,.8-.62c.32-.26,8.1-6.2,21.89-6.2s21.57,5.94,21.89,6.2l.8.62.14,1c.06.41,1.32,10.12-5.58,22.06S43.84,65.14,43.46,65.3ZM24.58,29.11a34.68,34.68,0,0,0,5,17.83A34.76,34.76,0,0,0,42.52,60.2,34.76,34.76,0,0,0,55.44,46.94a34.7,34.7,0,0,0,5-17.82c-2.19-1.35-8.43-4.56-17.94-4.56S26.75,27.76,24.58,29.11Z"
+       id="path3"
+       style="fill:#d40000" />
+  </g>
+  <metadata
+     id="metadata3">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>icon-fire station</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
